@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<libraryInfos>
+    <libraryInfo home="C:\Program Files (x86)\Java\jdk1.8.0_191" version="1.8.0_191">
+        <bootpath>
+            <entry path="C:\Program Files (x86)\Java\jdk1.8.0_191\jre\lib\resources.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jdk1.8.0_191\jre\lib\rt.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jdk1.8.0_191\jre\lib\sunrsasign.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jdk1.8.0_191\jre\lib\jsse.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jdk1.8.0_191\jre\lib\jce.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jdk1.8.0_191\jre\lib\charsets.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jdk1.8.0_191\jre\lib\jfr.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jdk1.8.0_191\jre\classes"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="C:\Program Files (x86)\Java\jdk1.8.0_191\jre\lib\ext"/>
+            <entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="C:\Program Files (x86)\Java\jdk1.8.0_191\jre\lib\endorsed"/>
+        </endorsedDirs>
+    </libraryInfo>
+    <libraryInfo home="D:\Downloads\eclipse-jee-2023-03-R-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.10.v20260205-0638\jre" version="21.0.10"/>
+    <libraryInfo home="C:\Program Files\Java\jdk1.8.0_91" version="1.8.0_91">
+        <bootpath>
+            <entry path="C:\Program Files\Java\jdk1.8.0_91\jre\lib\resources.jar"/>
+            <entry path="C:\Program Files\Java\jdk1.8.0_91\jre\lib\rt.jar"/>
+            <entry path="C:\Program Files\Java\jdk1.8.0_91\jre\lib\sunrsasign.jar"/>
+            <entry path="C:\Program Files\Java\jdk1.8.0_91\jre\lib\jsse.jar"/>
+            <entry path="C:\Program Files\Java\jdk1.8.0_91\jre\lib\jce.jar"/>
+            <entry path="C:\Program Files\Java\jdk1.8.0_91\jre\lib\charsets.jar"/>
+            <entry path="C:\Program Files\Java\jdk1.8.0_91\jre\lib\jfr.jar"/>
+            <entry path="C:\Program Files\Java\jdk1.8.0_91\jre\classes"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="C:\Program Files\Java\jdk1.8.0_91\jre\lib\ext"/>
+            <entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="C:\Program Files\Java\jdk1.8.0_91\jre\lib\endorsed"/>
+        </endorsedDirs>
+    </libraryInfo>
+    <libraryInfo home="E:\jdk1.8.0_191" version="1.8.0_191">
+        <bootpath>
+            <entry path="E:\jdk1.8.0_191\jre\lib\resources.jar"/>
+            <entry path="E:\jdk1.8.0_191\jre\lib\rt.jar"/>
+            <entry path="E:\jdk1.8.0_191\jre\lib\sunrsasign.jar"/>
+            <entry path="E:\jdk1.8.0_191\jre\lib\jsse.jar"/>
+            <entry path="E:\jdk1.8.0_191\jre\lib\jce.jar"/>
+            <entry path="E:\jdk1.8.0_191\jre\lib\charsets.jar"/>
+            <entry path="E:\jdk1.8.0_191\jre\lib\jfr.jar"/>
+            <entry path="E:\jdk1.8.0_191\jre\classes"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="E:\jdk1.8.0_191\jre\lib\ext"/>
+            <entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="E:\jdk1.8.0_191\jre\lib\endorsed"/>
+        </endorsedDirs>
+    </libraryInfo>
+    <libraryInfo home="D:\Downloads\eclipse-jee-2023-03-R-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.10.v20260205-0638" version="21.0.10">
+        <bootpath>
+            <entry path="null"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="null"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="null"/>
+        </endorsedDirs>
+    </libraryInfo>
+    <libraryInfo home="C:\Program Files\Java\jdk-20" version="20.0.2"/>
+    <libraryInfo home="C:\Program Files\Java\jre1.8.0_91" version="1.8.0_91">
+        <bootpath>
+            <entry path="C:\Program Files\Java\jre1.8.0_91\lib\resources.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_91\lib\rt.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_91\lib\sunrsasign.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_91\lib\jsse.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_91\lib\jce.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_91\lib\charsets.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_91\lib\jfr.jar"/>
+            <entry path="C:\Program Files\Java\jre1.8.0_91\classes"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="C:\Program Files\Java\jre1.8.0_91\lib\ext"/>
+            <entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="C:\Program Files\Java\jre1.8.0_91\lib\endorsed"/>
+        </endorsedDirs>
+    </libraryInfo>
+    <libraryInfo home="C:\Program Files (x86)\Java\jre1.8.0_341" version="1.8.0_341">
+        <bootpath>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_341\lib\resources.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_341\lib\rt.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_341\lib\jsse.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_341\lib\jce.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_341\lib\charsets.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_341\lib\jfr.jar"/>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_341\classes"/>
+        </bootpath>
+        <extensionDirs>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_341\lib\ext"/>
+            <entry path="C:\WINDOWS\Sun\Java\lib\ext"/>
+        </extensionDirs>
+        <endorsedDirs>
+            <entry path="C:\Program Files (x86)\Java\jre1.8.0_341\lib\endorsed"/>
+        </endorsedDirs>
+    </libraryInfo>
+</libraryInfos>
